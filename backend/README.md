@@ -37,3 +37,8 @@ Notes:
 
 - Deleting an employee cascades to delete their attendance records.
 - Indexes are created on startup to enforce uniqueness (employee_id, email, attendance per employee+date).
+
+Health checks:
+
+- A health endpoint is available at `/healthz` which performs a MongoDB ping. Configure your platform (Render) health checks to use this endpoint so failed DB connections cause the service to be marked unhealthy and restarted.
+- Ensure `MONGO_URI` is set as an environment variable in your deployed environment (Render) — do not store credentials in source code.
