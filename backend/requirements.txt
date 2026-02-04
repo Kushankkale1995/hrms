@@ -3,3 +3,4 @@ uvicorn
 motor
 python-dotenv
 email-validator
+pymongo[srv]

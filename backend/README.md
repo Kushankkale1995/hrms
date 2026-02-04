@@ -16,6 +16,7 @@ pip install -r requirements.txt
 ```
 
 3. Start MongoDB locally (default URI: mongodb://localhost:27017/)
+   Alternatively, set the `MONGO_URI` environment variable (for example in a local `.env` file) to point to your MongoDB instance.
 4. Run the app (from `backend` folder):
 
 ```

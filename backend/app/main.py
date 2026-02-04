@@ -30,7 +30,7 @@ async def startup():
 
 @app.get("/")
 async def root():
-    return {"message": "HRMS Lite API"}
+    return {"message": "HRMS Lite API", "status": "Backend is running!"}
 
 app.include_router(employee.router)
 app.include_router(attendance.router)
